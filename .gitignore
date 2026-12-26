@@ -1,0 +1,13 @@
+# terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+.terraform.lock.hcl
+# build artifacts, terraform zips lambdas itself
+*.zip
+# local
+.env
+.venv/
+__pycache__/
+build/
