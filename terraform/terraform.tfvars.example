@@ -1,0 +1,3 @@
+aws_region = "ap-south-1"
+bucket_name = "financial-data-engineering-poc-bhargav-2026"
+glue_database_name = "financial_poc"
